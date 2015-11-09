@@ -35,7 +35,7 @@ Keybindings I commonly use broken in to Mnemonic Namespaces (where possible).
 | ------------------------- |:-------------:|
 | Save file                 | `SPC f s`     |
 | Copy file                 | `SPC f c`     |
-| Toggle Neotree            | `SPC f c`     |
+| Toggle Neotree            | `SPC f t`     |
 _NOTE: Neotree is an emacs clone of Vim's NERD Tree plugin that allows you to visually explore the file-system._
 
 | spacemacs dotfile         | `SPC f e`     |
