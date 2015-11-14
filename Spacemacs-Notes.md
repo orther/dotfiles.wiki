@@ -61,6 +61,8 @@ _NOTE: Neotree is an emacs clone of Vim's NERD Tree plugin that allows you to vi
 #### Clojure
 Clojure major mode is trigger for the following file extensions: `.clj`, `.cljs`, `.cljc`
 
+The official spacemacs clojure docs: [Spacemacs CIDER](https://github.com/syl20bnr/spacemacs/tree/master/layers/%2Blang/clojure)
+
 | cider                       | `SPC m s`     | Notes |
 | --------------------------- |:-------------:| ----- |
 | cider-jack-in               | `SPC m s i`   | Launch a nREPL server and client from Emacs
