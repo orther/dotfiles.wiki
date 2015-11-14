@@ -67,4 +67,5 @@ Clojure major mode is trigger for the following file extensions: `.clj`, `.cljs`
 | cider-connect               | `SPC m s c`   | Connect to a running nREPL server
 | cider-quit                  | `SPC m s q`   | Close current nREPL connection
 | cider-switch-to-repl-buffer | `SPC m s s`   | The same `SPC m s s` keybinding from within the repl buffer moves you to the clojure buffer you entered the repl from.
-| cider-send-ns-form-to-repl  | `SPC m s n`   | To gain focus on the repl after afterwards you can capitalize the "n" to `SPC m s N`
+| cider-send-ns-form-to-repl  | `SPC m s n`   | Switch the namespace of the REPL buffer to the namespace of the current buffer. (To gain focus on the repl after afterwards you can capitalize the "n" to `SPC m s N`)
+| cider-load-buffer  | `SPC m s b`   | Load (eval) the current buffer. (To gain focus on the repl after afterwards you can capitalize the "b" to `SPC m s B`)
