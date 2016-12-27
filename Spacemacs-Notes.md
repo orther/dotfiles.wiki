@@ -22,6 +22,8 @@ Keybindings I commonly use broken in to Mnemonic Namespaces (where possible).
 | Sort text                 | `SPC x l s`    | If no text selected operates on entire buffer.
 | Uniquify text             | `SPC x l s`    | If no text selected operates on entire buffer.
 | Move to line w/ avy-line  | `SPC l`        | This adds unique char(s) on each line so you can jump to the line you want by hitting whatever char represents the line you're interested in.
+| Search & replace string   | `SPC p R`      | This will search for a string within a project and allow you to replace instances of it interactively.
+| Search & replace regex    | `SPC p %`      | This will search for a regex pattern within a project and allow you to replace instances of it interactively.
 
 ### Toggle
 | base                      | `SPC t`       |
