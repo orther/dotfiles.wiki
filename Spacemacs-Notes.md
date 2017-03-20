@@ -59,6 +59,7 @@ _NOTE: Neotree is an emacs clone of Vim's NERD Tree plugin that allows you to vi
 | base                      | `SPC m`       |
 | ------------------------- |:-------------:|
 | List major mode keybinds  | `SPC m ?`     |
+| Helm switch major mode    | `SPC h M`     |
 
 #### Clojure
 Clojure major mode is trigger for the following file extensions: `.clj`, `.cljs`, `.cljc`
