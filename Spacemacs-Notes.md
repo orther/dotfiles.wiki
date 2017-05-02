@@ -25,6 +25,8 @@ Keybindings I commonly use broken in to Mnemonic Namespaces (where possible).
 | Search & replace string   | `SPC p R`      | This will search for a string within a project and allow you to replace instances of it interactively.
 | Search & replace regex    | `SPC p %`      | This will search for a regex pattern within a project and allow you to replace instances of it interactively.
 
+_**NOTE:** To open list of search and replace buffers use `C-c C-e`_
+
 ### Toggle
 | base                      | `SPC t`       |
 | ------------------------- |:-------------:|
